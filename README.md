@@ -1,5 +1,7 @@
 # AESI – Amazônia Legal: reprodução, extensão e teste de estresse hídrico
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25405519.svg)](https://doi.org/10.5281/zenodo.25405519)
+
 Código, dados e saídas do artigo:
 
 > ESQUERDO, P. R. C.; PEREIRA, R. S. **A forma de reposição pesa mais que a seca**: reprodução, extensão e teste de estresse hídrico de um índice fuzzy de sustentabilidade energética da Amazônia Legal. Manuscrito submetido ao *Journal of Engineering Research* (Atena Editora), 2026.
@@ -68,7 +70,7 @@ Código sob a licença MIT (`LICENSE`). Dados derivados, saídas e figuras sob C
 
 ## Como citar
 
-Cite o artigo acima e este repositório (`CITATION.cff`).
+Cite o artigo acima e este repositório: ESQUERDO, P. R. C.; PEREIRA, R. S. **AESI – Amazônia Legal**: reprodução, extensão e teste de estresse hídrico. Versão 1.0.0. Zenodo, 2026. DOI: https://doi.org/10.5281/zenodo.25405519. O DOI de conceito, que aponta sempre para a versão mais recente, é https://doi.org/10.5281/zenodo.25405518.
 
 ## Referência
 

@@ -12,6 +12,7 @@ authors:
     orcid: "https://orcid.org/0000-0002-2696-0283"
     affiliation: "Universidade Federal Rural da Amazônia (UFRA)"
 license: MIT
+doi: "10.5281/zenodo.25405519"
 version: "1.0.0"
 date-released: "2026-12-19"
 repository-code: "https://github.com/EngPauloEsquerdo/aesi-amazonia-legal"
