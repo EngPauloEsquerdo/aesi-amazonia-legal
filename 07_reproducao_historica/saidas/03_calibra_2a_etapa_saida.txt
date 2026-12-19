@@ -1,0 +1,34 @@
+BR [('MMMMM', np.float64(0.58)), ('MSMMM', np.float64(0.42)), ('SMMMM', np.float64(0.22)), ('SSMMM', np.float64(0.22))]
+NORTE [('MMWMM', np.float64(0.21)), ('MMWSM', np.float64(0.21)), ('MMMMM', np.float64(0.71)), ('MMMSM', np.float64(0.29)), ('SMWMM', np.float64(0.21)), ('SMWSM', np.float64(0.21)), ('SMMMM', np.float64(0.29)), ('SMMSM', np.float64(0.29))]
+AML [('MMMMM', np.float64(0.74)), ('MMMSM', np.float64(0.26)), ('SMMMM', np.float64(0.26)), ('SMMSM', np.float64(0.26))]
+RO [('MWMMM', np.float64(0.38)), ('MWMMS', np.float64(0.38)), ('MMMMM', np.float64(0.33)), ('MMMMS', np.float64(0.33)), ('SWMMM', np.float64(0.38)), ('SWMMS', np.float64(0.62)), ('SMMMM', np.float64(0.33)), ('SMMMS', np.float64(0.33))]
+AC [('MMWMM', np.float64(0.28)), ('MMMMM', np.float64(0.72))]
+AM [('WMWMM', np.float64(0.22)), ('WMMMM', np.float64(0.66)), ('WSWMM', np.float64(0.22)), ('WSMMM', np.float64(0.34)), ('MMWMM', np.float64(0.22)), ('MMMMM', np.float64(0.34)), ('MSWMM', np.float64(0.22)), ('MSMMM', np.float64(0.34))]
+RR [('MMMMW', np.float64(0.33)), ('MMMMM', np.float64(0.33)), ('MMMSW', np.float64(0.34)), ('MMMSM', np.float64(0.66)), ('MSMMW', np.float64(0.22)), ('MSMMM', np.float64(0.22)), ('MSMSW', np.float64(0.22)), ('MSMSM', np.float64(0.22))]
+PA [('MMWMW', np.float64(0.45)), ('MMWMM', np.float64(0.38)), ('MMWSW', np.float64(0.3)), ('MMWSM', np.float64(0.3)), ('MMMMW', np.float64(0.33)), ('MMMMM', np.float64(0.33)), ('MMMSW', np.float64(0.3)), ('MMMSM', np.float64(0.3)), ('SMWMW', np.float64(0.55)), ('SMWMM', np.float64(0.38)), ('SMWSW', np.float64(0.3)), ('SMWSM', np.float64(0.3)), ('SMMMW', np.float64(0.33)), ('SMMMM', np.float64(0.33)), ('SMMSW', np.float64(0.3)), ('SMMSM', np.float64(0.3))]
+AP [('MMMMM', np.float64(0.4)), ('MMMSM', np.float64(0.33)), ('SMMMM', np.float64(0.6)), ('SMMSM', np.float64(0.33))]
+TO [('MMMMM', np.float64(0.33)), ('SMMMM', np.float64(0.67))]
+MA [('WMWMW', np.float64(0.25)), ('WMWMM', np.float64(0.25)), ('WMMMW', np.float64(0.25)), ('WMMMM', np.float64(0.25)), ('MMWMW', np.float64(0.25)), ('MMWMM', np.float64(0.43)), ('MMMMW', np.float64(0.25)), ('MMMMM', np.float64(0.57))]
+MT [('MMMMM', np.float64(0.33)), ('MMSMM', np.float64(0.33)), ('MSMMM', np.float64(0.33)), ('MSSMM', np.float64(0.33)), ('SMMMM', np.float64(0.33)), ('SMSMM', np.float64(0.37)), ('SSMMM', np.float64(0.33)), ('SSSMM', np.float64(0.63))]
+(np.int64(12), np.float64(-0.0001905616175493694), (np.float64(0.3), np.float64(0.2), np.float64(0.2), np.float64(0.2), np.float64(0.1)), (np.float64(0.25), np.float64(0.4375), np.float64(0.625), np.float64(0.8125)))
+(np.int64(11), np.float64(-0.0009917686066649647), (np.float64(0.3), np.float64(0.2), np.float64(0.3), np.float64(0.1), np.float64(0.1)), (np.float64(0.1875), np.float64(0.4375), np.float64(0.625), np.float64(0.875)))
+(np.int64(11), np.float64(-0.002822290426651125), (np.float64(0.3), np.float64(0.2), np.float64(0.2), np.float64(0.2), np.float64(0.1)), (np.float64(0.1875), np.float64(0.4375), np.float64(0.625), np.float64(0.8125)))
+(np.int64(11), np.float64(-0.003882072662703083), (np.float64(0.3), np.float64(0.2), np.float64(0.3), np.float64(0.2), np.float64(0.0)), (np.float64(0.25), np.float64(0.5), np.float64(0.625), np.float64(0.8125)))
+(np.int64(11), np.float64(-0.003882072662703083), (np.float64(0.3), np.float64(0.2), np.float64(0.3), np.float64(0.2), np.float64(0.0)), (np.float64(0.25), np.float64(0.4375), np.float64(0.625), np.float64(0.8125)))
+(np.int64(11), np.float64(-0.003882831692880505), (np.float64(0.4), np.float64(0.2), np.float64(0.2), np.float64(0.2), np.float64(0.0)), (np.float64(0.25), np.float64(0.5), np.float64(0.6875), np.float64(0.875)))
+(np.int64(11), np.float64(-0.003882831692880505), (np.float64(0.4), np.float64(0.2), np.float64(0.2), np.float64(0.2), np.float64(0.0)), (np.float64(0.25), np.float64(0.5), np.float64(0.6875), np.float64(0.8125)))
+(np.int64(11), np.float64(-0.003882831692880505), (np.float64(0.4), np.float64(0.2), np.float64(0.2), np.float64(0.2), np.float64(0.0)), (np.float64(0.25), np.float64(0.5), np.float64(0.625), np.float64(0.875)))
+distintos: 1085445
+P (1085445, 12)
+LOO BR: pub=0.522 prev_mediana=0.520 faixa=[0.519,0.522] n=2 acertos_outros=11
+LOO NORTE: pub=0.517 prev_mediana=0.517 faixa=[0.517,0.517] n=1 acertos_outros=11
+LOO AML: pub=0.539 prev_mediana=0.539 faixa=[0.539,0.539] n=1 acertos_outros=11
+LOO RO: pub=0.491 prev_mediana=0.515 faixa=[0.491,0.540] n=2 acertos_outros=11
+LOO AC: pub=0.419 prev_mediana=0.419 faixa=[0.419,0.419] n=1 acertos_outros=11
+LOO AM: pub=0.348 prev_mediana=0.335 faixa=[0.335,0.348] n=5 acertos_outros=11
+LOO RR: pub=0.527 prev_mediana=0.527 faixa=[0.527,0.527] n=1 acertos_outros=11
+LOO PA: pub=0.480 prev_mediana=0.480 faixa=[0.480,0.480] n=1 acertos_outros=11
+LOO AP: pub=0.586 prev_mediana=0.586 faixa=[0.586,0.586] n=1 acertos_outros=11
+LOO TO: pub=0.647 prev_mediana=0.647 faixa=[0.647,0.647] n=1 acertos_outros=11
+LOO MA: pub=0.379 prev_mediana=0.379 faixa=[0.379,0.379] n=1 acertos_outros=11
+LOO MT: pub=0.691 prev_mediana=0.691 faixa=[0.691,0.691] n=1 acertos_outros=11

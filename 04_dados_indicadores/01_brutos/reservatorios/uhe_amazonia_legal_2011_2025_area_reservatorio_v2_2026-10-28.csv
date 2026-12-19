@@ -1,0 +1,16 @@
+usina;uf_atribuida;ano_entrada_operacao;area_km2;origem_area;status
+Rondon II;RO;2011;80.3;residuo: ARH RO 2018 (1273,2) - Samuel 560 - Santo Antonio 271,3 - Jirau 361,6;a verificar (sem efeito na serie 2012-2024: entrou antes de 2012)
+Estreito;MA;2011;590.0;igual ao ARH MA 2018 do artigo (unica UHE > 30 MW no MA);derivado do artigo
+Dardanelos;MT;2011;0.24;ANA NT 330/2005/SOC (DRDH), area inundada no NA maximo;conferido (ANA)
+Santo Antonio;RO;2012;271.3;ANA Resolucao 465/2008 (outorga) e 556/2006 (DRDH), NA max. normal 70,0 m;conferido (ANA)
+Jirau;RO;2013;361.6;concessionaria (Jirau Energia), cota 90 m, eixo construido, enquanto a ANA Resolucao 555/2006 da 258,0 km2 para o eixo original, alterado em 2008;conferido (concessionaria, ato da ANA do eixo original difere)
+Santo Antonio do Jari;AP;2014;31.7;fecha a soma do AP 2018 (Coaracy Nunes 23 + 17,7 + 48 + 31,7 = 120,4);derivado do artigo
+Ferreira Gomes;AP;2014;17.7;idem;derivado do artigo
+Teles Pires;PA;2015;151.8;ANA NT 131/2010/GEREG/SOF (DRDH), NA max. normal;conferido (ANA)
+Belo Monte;PA;2016;516.0;ANA Resolucao 911/2014 (DRDH): reservatorio do Xingu 386 + reservatorio dos canais 130, NA max. normal 97 m;conferido (ANA)
+Cachoeira Caldeirao;AP;2016;48.0;fecha a soma do AP 2018;derivado do artigo
+Salto Apiacas;MT;2016;8.0;pequeno porte, valor de referencia;a verificar (efeito < 0,6% do ARH de MT)
+Sao Manoel;PA;2018;66.0;ANA NT 022/2011/GEREG/SRE (DRDH), NA max. normal 161 m, entrada em 28/12/2017 contada a partir de 2018;conferido (ANA)
+Colider;MT;2019;171.7;ANA NT 075/2010/GEREG/SOF (DRDH), NA max. normal;conferido (ANA)
+Sinop;MT;2019;329.6;ANA NT 139/2010/GEREG/SOF (DRDH), NA max. normal 302 m;conferido (ANA)
+Juruena;MT;2025;5.0;valor de referencia;a verificar (efeito < 0,3% do ARH de MT)

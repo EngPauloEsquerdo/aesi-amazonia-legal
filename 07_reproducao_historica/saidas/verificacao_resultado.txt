@@ -1,0 +1,6 @@
+spearman_ranking: 1.0
+ranking_reproduzido: ['MT', 'TO', 'AP', 'RR', 'RO', 'PA', 'AC', 'MA', 'AM']
+extremos_coincidem: True
+dif_max: 0.0005
+frac_dif_ate_0_05: 1.0
+nivel: R1

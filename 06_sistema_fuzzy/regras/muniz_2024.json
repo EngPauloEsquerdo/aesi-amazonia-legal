@@ -1,0 +1,3530 @@
+{
+ "_fonte": "Muniz et al. (2024), JIFS 46(1):2433-2446, DOI 10.3233/JIFS-235750",
+ "_gerado_por": "06_sistema_fuzzy/scripts/gera_config_muniz_2024.py",
+ "_status": {
+  "publicado": "arquitetura, Mamdani, termos e faixas (Tab. 6), saida triangular do AESI (Fig. 3), 9 e 243 regras",
+  "deduzido_1a_etapa": "regra da soma dos niveis; 8 de 9 celulas identificadas por dimensao, a 9a por simetria",
+  "calibrado_2a_etapa": "pesos TEC .3 ECO .2 SOC .2 ENV .2 INS .1 e cortes .25/.4375/.625/.8125 ajustados a Tabela 7",
+  "normalizacao": "min-max entre as unidades do ano (nao as faixas da Tab. 5); ver normalizacao abaixo"
+ },
+ "normalizacao": {
+  "metodo": "min-max entre as unidades avaliadas (Brasil, Norte, Amazonia Legal e 9 UF); 1 = melhor",
+  "polaridade": {
+   "TEC1": "-",
+   "TEC2": "+",
+   "ECO1": "-",
+   "ECO2": "+",
+   "SOC1": "+",
+   "SOC2": "-",
+   "ENV1": "-",
+   "ENV2": "-",
+   "INS1": "+",
+   "INS2": "+"
+  }
+ },
+ "pesos_2a_etapa": {
+  "TEC": 0.3,
+  "ECO": 0.2,
+  "SOC": 0.2,
+  "ENV": 0.2,
+  "INS": 0.1
+ },
+ "cortes_2a_etapa": [
+  0.25,
+  0.4375,
+  0.625,
+  0.8125
+ ],
+ "operadores": {
+  "e": "min",
+  "ou": "max",
+  "implicacao": "min",
+  "agregacao": "max",
+  "defuzzificacao": "centroide",
+  "pontos": 101
+ },
+ "subsistemas": [
+  {
+   "nome": "TEC",
+   "entradas": {
+    "TEC1": {
+     "universo": [
+      0,
+      1
+     ],
+     "termos": {
+      "fraco": [
+       "tri",
+       [
+        0.0,
+        0.0,
+        0.5
+       ]
+      ],
+      "medio": [
+       "tri",
+       [
+        0.0,
+        0.5,
+        1.0
+       ]
+      ],
+      "forte": [
+       "tri",
+       [
+        0.5,
+        1.0,
+        1.0
+       ]
+      ]
+     }
+    },
+    "TEC2": {
+     "universo": [
+      0,
+      1
+     ],
+     "termos": {
+      "fraco": [
+       "tri",
+       [
+        0.0,
+        0.0,
+        0.5
+       ]
+      ],
+      "medio": [
+       "tri",
+       [
+        0.0,
+        0.5,
+        1.0
+       ]
+      ],
+      "forte": [
+       "tri",
+       [
+        0.5,
+        1.0,
+        1.0
+       ]
+      ]
+     }
+    }
+   },
+   "saida": {
+    "nome": "TEC",
+    "universo": [
+     0,
+     1
+    ],
+    "termos": {
+     "fraco": [
+      "tri",
+      [
+       0.0,
+       0.0,
+       0.5
+      ]
+     ],
+     "medio": [
+      "tri",
+      [
+       0.0,
+       0.5,
+       1.0
+      ]
+     ],
+     "forte": [
+      "tri",
+      [
+       0.5,
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "regras": [
+    {
+     "se": {
+      "TEC1": "fraco",
+      "TEC2": "fraco"
+     },
+     "entao": "fraco"
+    },
+    {
+     "se": {
+      "TEC1": "fraco",
+      "TEC2": "medio"
+     },
+     "entao": "fraco"
+    },
+    {
+     "se": {
+      "TEC1": "fraco",
+      "TEC2": "forte"
+     },
+     "entao": "medio"
+    },
+    {
+     "se": {
+      "TEC1": "medio",
+      "TEC2": "fraco"
+     },
+     "entao": "fraco"
+    },
+    {
+     "se": {
+      "TEC1": "medio",
+      "TEC2": "medio"
+     },
+     "entao": "medio"
+    },
+    {
+     "se": {
+      "TEC1": "medio",
+      "TEC2": "forte"
+     },
+     "entao": "forte"
+    },
+    {
+     "se": {
+      "TEC1": "forte",
+      "TEC2": "fraco"
+     },
+     "entao": "medio"
+    },
+    {
+     "se": {
+      "TEC1": "forte",
+      "TEC2": "medio"
+     },
+     "entao": "forte"
+    },
+    {
+     "se": {
+      "TEC1": "forte",
+      "TEC2": "forte"
+     },
+     "entao": "forte"
+    }
+   ]
+  },
+  {
+   "nome": "ECO",
+   "entradas": {
+    "ECO1": {
+     "universo": [
+      0,
+      1
+     ],
+     "termos": {
+      "fraco": [
+       "tri",
+       [
+        0.0,
+        0.0,
+        0.5
+       ]
+      ],
+      "medio": [
+       "tri",
+       [
+        0.0,
+        0.5,
+        1.0
+       ]
+      ],
+      "forte": [
+       "tri",
+       [
+        0.5,
+        1.0,
+        1.0
+       ]
+      ]
+     }
+    },
+    "ECO2": {
+     "universo": [
+      0,
+      1
+     ],
+     "termos": {
+      "fraco": [
+       "tri",
+       [
+        0.0,
+        0.0,
+        0.5
+       ]
+      ],
+      "medio": [
+       "tri",
+       [
+        0.0,
+        0.5,
+        1.0
+       ]
+      ],
+      "forte": [
+       "tri",
+       [
+        0.5,
+        1.0,
+        1.0
+       ]
+      ]
+     }
+    }
+   },
+   "saida": {
+    "nome": "ECO",
+    "universo": [
+     0,
+     1
+    ],
+    "termos": {
+     "fraco": [
+      "tri",
+      [
+       0.0,
+       0.0,
+       0.5
+      ]
+     ],
+     "medio": [
+      "tri",
+      [
+       0.0,
+       0.5,
+       1.0
+      ]
+     ],
+     "forte": [
+      "tri",
+      [
+       0.5,
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "regras": [
+    {
+     "se": {
+      "ECO1": "fraco",
+      "ECO2": "fraco"
+     },
+     "entao": "fraco"
+    },
+    {
+     "se": {
+      "ECO1": "fraco",
+      "ECO2": "medio"
+     },
+     "entao": "fraco"
+    },
+    {
+     "se": {
+      "ECO1": "fraco",
+      "ECO2": "forte"
+     },
+     "entao": "medio"
+    },
+    {
+     "se": {
+      "ECO1": "medio",
+      "ECO2": "fraco"
+     },
+     "entao": "fraco"
+    },
+    {
+     "se": {
+      "ECO1": "medio",
+      "ECO2": "medio"
+     },
+     "entao": "medio"
+    },
+    {
+     "se": {
+      "ECO1": "medio",
+      "ECO2": "forte"
+     },
+     "entao": "forte"
+    },
+    {
+     "se": {
+      "ECO1": "forte",
+      "ECO2": "fraco"
+     },
+     "entao": "medio"
+    },
+    {
+     "se": {
+      "ECO1": "forte",
+      "ECO2": "medio"
+     },
+     "entao": "forte"
+    },
+    {
+     "se": {
+      "ECO1": "forte",
+      "ECO2": "forte"
+     },
+     "entao": "forte"
+    }
+   ]
+  },
+  {
+   "nome": "SOC",
+   "entradas": {
+    "SOC1": {
+     "universo": [
+      0,
+      1
+     ],
+     "termos": {
+      "fraco": [
+       "tri",
+       [
+        0.0,
+        0.0,
+        0.5
+       ]
+      ],
+      "medio": [
+       "tri",
+       [
+        0.0,
+        0.5,
+        1.0
+       ]
+      ],
+      "forte": [
+       "tri",
+       [
+        0.5,
+        1.0,
+        1.0
+       ]
+      ]
+     }
+    },
+    "SOC2": {
+     "universo": [
+      0,
+      1
+     ],
+     "termos": {
+      "fraco": [
+       "tri",
+       [
+        0.0,
+        0.0,
+        0.5
+       ]
+      ],
+      "medio": [
+       "tri",
+       [
+        0.0,
+        0.5,
+        1.0
+       ]
+      ],
+      "forte": [
+       "tri",
+       [
+        0.5,
+        1.0,
+        1.0
+       ]
+      ]
+     }
+    }
+   },
+   "saida": {
+    "nome": "SOC",
+    "universo": [
+     0,
+     1
+    ],
+    "termos": {
+     "fraco": [
+      "tri",
+      [
+       0.0,
+       0.0,
+       0.5
+      ]
+     ],
+     "medio": [
+      "tri",
+      [
+       0.0,
+       0.5,
+       1.0
+      ]
+     ],
+     "forte": [
+      "tri",
+      [
+       0.5,
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "regras": [
+    {
+     "se": {
+      "SOC1": "fraco",
+      "SOC2": "fraco"
+     },
+     "entao": "fraco"
+    },
+    {
+     "se": {
+      "SOC1": "fraco",
+      "SOC2": "medio"
+     },
+     "entao": "fraco"
+    },
+    {
+     "se": {
+      "SOC1": "fraco",
+      "SOC2": "forte"
+     },
+     "entao": "medio"
+    },
+    {
+     "se": {
+      "SOC1": "medio",
+      "SOC2": "fraco"
+     },
+     "entao": "fraco"
+    },
+    {
+     "se": {
+      "SOC1": "medio",
+      "SOC2": "medio"
+     },
+     "entao": "medio"
+    },
+    {
+     "se": {
+      "SOC1": "medio",
+      "SOC2": "forte"
+     },
+     "entao": "forte"
+    },
+    {
+     "se": {
+      "SOC1": "forte",
+      "SOC2": "fraco"
+     },
+     "entao": "medio"
+    },
+    {
+     "se": {
+      "SOC1": "forte",
+      "SOC2": "medio"
+     },
+     "entao": "forte"
+    },
+    {
+     "se": {
+      "SOC1": "forte",
+      "SOC2": "forte"
+     },
+     "entao": "forte"
+    }
+   ]
+  },
+  {
+   "nome": "ENV",
+   "entradas": {
+    "ENV1": {
+     "universo": [
+      0,
+      1
+     ],
+     "termos": {
+      "fraco": [
+       "tri",
+       [
+        0.0,
+        0.0,
+        0.5
+       ]
+      ],
+      "medio": [
+       "tri",
+       [
+        0.0,
+        0.5,
+        1.0
+       ]
+      ],
+      "forte": [
+       "tri",
+       [
+        0.5,
+        1.0,
+        1.0
+       ]
+      ]
+     }
+    },
+    "ENV2": {
+     "universo": [
+      0,
+      1
+     ],
+     "termos": {
+      "fraco": [
+       "tri",
+       [
+        0.0,
+        0.0,
+        0.5
+       ]
+      ],
+      "medio": [
+       "tri",
+       [
+        0.0,
+        0.5,
+        1.0
+       ]
+      ],
+      "forte": [
+       "tri",
+       [
+        0.5,
+        1.0,
+        1.0
+       ]
+      ]
+     }
+    }
+   },
+   "saida": {
+    "nome": "ENV",
+    "universo": [
+     0,
+     1
+    ],
+    "termos": {
+     "fraco": [
+      "tri",
+      [
+       0.0,
+       0.0,
+       0.5
+      ]
+     ],
+     "medio": [
+      "tri",
+      [
+       0.0,
+       0.5,
+       1.0
+      ]
+     ],
+     "forte": [
+      "tri",
+      [
+       0.5,
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "regras": [
+    {
+     "se": {
+      "ENV1": "fraco",
+      "ENV2": "fraco"
+     },
+     "entao": "fraco"
+    },
+    {
+     "se": {
+      "ENV1": "fraco",
+      "ENV2": "medio"
+     },
+     "entao": "fraco"
+    },
+    {
+     "se": {
+      "ENV1": "fraco",
+      "ENV2": "forte"
+     },
+     "entao": "medio"
+    },
+    {
+     "se": {
+      "ENV1": "medio",
+      "ENV2": "fraco"
+     },
+     "entao": "fraco"
+    },
+    {
+     "se": {
+      "ENV1": "medio",
+      "ENV2": "medio"
+     },
+     "entao": "medio"
+    },
+    {
+     "se": {
+      "ENV1": "medio",
+      "ENV2": "forte"
+     },
+     "entao": "forte"
+    },
+    {
+     "se": {
+      "ENV1": "forte",
+      "ENV2": "fraco"
+     },
+     "entao": "medio"
+    },
+    {
+     "se": {
+      "ENV1": "forte",
+      "ENV2": "medio"
+     },
+     "entao": "forte"
+    },
+    {
+     "se": {
+      "ENV1": "forte",
+      "ENV2": "forte"
+     },
+     "entao": "forte"
+    }
+   ]
+  },
+  {
+   "nome": "INS",
+   "entradas": {
+    "INS1": {
+     "universo": [
+      0,
+      1
+     ],
+     "termos": {
+      "fraco": [
+       "tri",
+       [
+        0.0,
+        0.0,
+        0.5
+       ]
+      ],
+      "medio": [
+       "tri",
+       [
+        0.0,
+        0.5,
+        1.0
+       ]
+      ],
+      "forte": [
+       "tri",
+       [
+        0.5,
+        1.0,
+        1.0
+       ]
+      ]
+     }
+    },
+    "INS2": {
+     "universo": [
+      0,
+      1
+     ],
+     "termos": {
+      "fraco": [
+       "tri",
+       [
+        0.0,
+        0.0,
+        0.5
+       ]
+      ],
+      "medio": [
+       "tri",
+       [
+        0.0,
+        0.5,
+        1.0
+       ]
+      ],
+      "forte": [
+       "tri",
+       [
+        0.5,
+        1.0,
+        1.0
+       ]
+      ]
+     }
+    }
+   },
+   "saida": {
+    "nome": "INS",
+    "universo": [
+     0,
+     1
+    ],
+    "termos": {
+     "fraco": [
+      "tri",
+      [
+       0.0,
+       0.0,
+       0.5
+      ]
+     ],
+     "medio": [
+      "tri",
+      [
+       0.0,
+       0.5,
+       1.0
+      ]
+     ],
+     "forte": [
+      "tri",
+      [
+       0.5,
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "regras": [
+    {
+     "se": {
+      "INS1": "fraco",
+      "INS2": "fraco"
+     },
+     "entao": "fraco"
+    },
+    {
+     "se": {
+      "INS1": "fraco",
+      "INS2": "medio"
+     },
+     "entao": "fraco"
+    },
+    {
+     "se": {
+      "INS1": "fraco",
+      "INS2": "forte"
+     },
+     "entao": "medio"
+    },
+    {
+     "se": {
+      "INS1": "medio",
+      "INS2": "fraco"
+     },
+     "entao": "fraco"
+    },
+    {
+     "se": {
+      "INS1": "medio",
+      "INS2": "medio"
+     },
+     "entao": "medio"
+    },
+    {
+     "se": {
+      "INS1": "medio",
+      "INS2": "forte"
+     },
+     "entao": "forte"
+    },
+    {
+     "se": {
+      "INS1": "forte",
+      "INS2": "fraco"
+     },
+     "entao": "medio"
+    },
+    {
+     "se": {
+      "INS1": "forte",
+      "INS2": "medio"
+     },
+     "entao": "forte"
+    },
+    {
+     "se": {
+      "INS1": "forte",
+      "INS2": "forte"
+     },
+     "entao": "forte"
+    }
+   ]
+  },
+  {
+   "nome": "AESI",
+   "entradas": {
+    "TEC": {
+     "universo": [
+      0,
+      1
+     ],
+     "termos": {
+      "fraco": [
+       "tri",
+       [
+        0.0,
+        0.0,
+        0.5
+       ]
+      ],
+      "medio": [
+       "tri",
+       [
+        0.0,
+        0.5,
+        1.0
+       ]
+      ],
+      "forte": [
+       "tri",
+       [
+        0.5,
+        1.0,
+        1.0
+       ]
+      ]
+     }
+    },
+    "ECO": {
+     "universo": [
+      0,
+      1
+     ],
+     "termos": {
+      "fraco": [
+       "tri",
+       [
+        0.0,
+        0.0,
+        0.5
+       ]
+      ],
+      "medio": [
+       "tri",
+       [
+        0.0,
+        0.5,
+        1.0
+       ]
+      ],
+      "forte": [
+       "tri",
+       [
+        0.5,
+        1.0,
+        1.0
+       ]
+      ]
+     }
+    },
+    "SOC": {
+     "universo": [
+      0,
+      1
+     ],
+     "termos": {
+      "fraco": [
+       "tri",
+       [
+        0.0,
+        0.0,
+        0.5
+       ]
+      ],
+      "medio": [
+       "tri",
+       [
+        0.0,
+        0.5,
+        1.0
+       ]
+      ],
+      "forte": [
+       "tri",
+       [
+        0.5,
+        1.0,
+        1.0
+       ]
+      ]
+     }
+    },
+    "ENV": {
+     "universo": [
+      0,
+      1
+     ],
+     "termos": {
+      "fraco": [
+       "tri",
+       [
+        0.0,
+        0.0,
+        0.5
+       ]
+      ],
+      "medio": [
+       "tri",
+       [
+        0.0,
+        0.5,
+        1.0
+       ]
+      ],
+      "forte": [
+       "tri",
+       [
+        0.5,
+        1.0,
+        1.0
+       ]
+      ]
+     }
+    },
+    "INS": {
+     "universo": [
+      0,
+      1
+     ],
+     "termos": {
+      "fraco": [
+       "tri",
+       [
+        0.0,
+        0.0,
+        0.5
+       ]
+      ],
+      "medio": [
+       "tri",
+       [
+        0.0,
+        0.5,
+        1.0
+       ]
+      ],
+      "forte": [
+       "tri",
+       [
+        0.5,
+        1.0,
+        1.0
+       ]
+      ]
+     }
+    }
+   },
+   "saida": {
+    "nome": "AESI",
+    "universo": [
+     0,
+     1
+    ],
+    "termos": {
+     "pessimo": [
+      "tri",
+      [
+       0.0,
+       0.0,
+       0.25
+      ]
+     ],
+     "ruim": [
+      "tri",
+      [
+       0.0,
+       0.25,
+       0.5
+      ]
+     ],
+     "regular": [
+      "tri",
+      [
+       0.25,
+       0.5,
+       0.75
+      ]
+     ],
+     "bom": [
+      "tri",
+      [
+       0.5,
+       0.75,
+       1.0
+      ]
+     ],
+     "excelente": [
+      "tri",
+      [
+       0.75,
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   },
+   "regras": [
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "pessimo"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "pessimo"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "pessimo"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "pessimo"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "pessimo"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "pessimo"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "pessimo"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "pessimo"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "pessimo"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "pessimo"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "pessimo"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "pessimo"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "pessimo"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "pessimo"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "pessimo"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "pessimo"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "pessimo"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "pessimo"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "fraco",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "pessimo"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "pessimo"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "medio",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "excelente"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "fraco",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "ruim"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "excelente"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "medio",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "excelente"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "fraco",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "regular"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "excelente"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "medio",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "excelente"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "fraco"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "medio"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "fraco",
+      "INS": "forte"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "fraco"
+     },
+     "entao": "bom"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "medio"
+     },
+     "entao": "excelente"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "medio",
+      "INS": "forte"
+     },
+     "entao": "excelente"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "fraco"
+     },
+     "entao": "excelente"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "medio"
+     },
+     "entao": "excelente"
+    },
+    {
+     "se": {
+      "TEC": "forte",
+      "ECO": "forte",
+      "SOC": "forte",
+      "ENV": "forte",
+      "INS": "forte"
+     },
+     "entao": "excelente"
+    }
+   ]
+  }
+ ],
+ "saida_final": "AESI"
+}

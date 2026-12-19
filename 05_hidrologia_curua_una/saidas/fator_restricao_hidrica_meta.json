@@ -1,0 +1,40 @@
+{
+ "periodo_linha_de_base": "1983-2003",
+ "linha_de_base_principal": "power",
+ "linhas_de_base": {
+  "power": {
+   "arquivo": "$AESI_HIDRO/mgb/linha_base_power/SIM_MC_1829.TXT",
+   "sha256": "1a3632be11cf934fc0d03b33333eaf41ae82f424168b1bf63708000ce6632753",
+   "Q_media_m3s": 202.15,
+   "E_3_unidades_30MW": 138.35,
+   "E_4_unidades_43MW": 163.79
+  },
+  "chirps": {
+   "arquivo": "$AESI_HIDRO/mgb/simulacao_calibrada_chirps/SIM_MC_1829.TXT",
+   "sha256": "061e121a1e3170e16e6e64a6d5c70f530bb085e5a981e6534cd499dcb4b8faf9",
+   "Q_media_m3s": 238.58,
+   "E_3_unidades_30MW": 147.17,
+   "E_4_unidades_43MW": 179.48
+  }
+ },
+ "Q_turb_m3s": {
+  "3_unidades_30MW": 184.1,
+  "4_unidades_43MW": 262.5
+ },
+ "verificacao_proxy_ons": {
+  "periodo": "2000-2021",
+  "turbinada_real_media_m3s": 140.6,
+  "proxy_min_Qafl_Qturb_media_m3s": 154.5,
+  "diferenca_pct": 9.9,
+  "correlacao_anual": 0.643
+ },
+ "anos_aquecimento_descartados": 2,
+ "rodadas_encontradas": 18,
+ "rodadas_faltando": [],
+ "vies_modelo_calibrado": {
+  "periodo": "2000-2014",
+  "Q_sim_media_m3s": 256.6,
+  "Q_obs_media_m3s": 259.0,
+  "PBIAS_pct": -0.92
+ }
+}

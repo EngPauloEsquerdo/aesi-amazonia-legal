@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Se usar este material, cite o artigo e este repositório."
+title: "AESI – Amazônia Legal: reprodução, extensão e teste de estresse hídrico"
+type: software
+authors:
+  - family-names: Esquerdo
+    given-names: Paulo Ricardo de Carvalho
+    orcid: "https://orcid.org/0009-0008-9063-5232"
+    affiliation: "Universidade Federal Rural da Amazônia (UFRA)"
+  - family-names: Pereira
+    given-names: Ricardo da Silva
+    orcid: "https://orcid.org/0000-0002-2696-0283"
+    affiliation: "Universidade Federal Rural da Amazônia (UFRA)"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-19"
+repository-code: "https://github.com/EngPauloEsquerdo/aesi-amazonia-legal"
+keywords:
+  - sustentabilidade energética
+  - lógica fuzzy
+  - reprodutibilidade
+  - hidreletricidade
+  - CMIP6
+  - Amazônia Legal

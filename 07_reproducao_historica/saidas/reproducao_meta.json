@@ -1,0 +1,99 @@
+{
+ "pdf_sha256": "ba96a09579fa9558ae6adf8fe400e2db3a5b030de03974723c7e1f239ec50512",
+ "entradas_sha256": {
+  "tabela1_energia_2018_GWh.csv": "dd8d664cc8ea58541bd56bbccc36e4bf7674bcbb504133babb88575c5c7d6b3c",
+  "tabela2_social_ambiental_2018.csv": "c3cb3de370dd941e9fe51fe987fa70579b20ff1ab5c1ba30bae0614aa05ec9e1",
+  "tabela7_subindices_AESI.csv": "3d96763d0975ed473fa6b2916670cba8060aaa2a6e39e9234418e1268f3f9df8"
+ },
+ "config_sha256": "4bf37ec2df159c843da949ee90ab09ed239f1e28810056f7e5c687d4eadda19f",
+ "tolerancia": 0.0015,
+ "limites_normalizacao": {
+  "TEC1": {
+   "min": 0.00012996014555536302,
+   "max": 1.3180644945025477,
+   "extremos_sao_estados": true
+  },
+  "TEC2": {
+   "min": 0.0,
+   "max": 0.9999677686216787,
+   "extremos_sao_estados": true
+  },
+  "ECO1": {
+   "min": 0.01697848784247775,
+   "max": 0.8418402059486048,
+   "extremos_sao_estados": true
+  },
+  "ECO2": {
+   "min": 12.689260251449305,
+   "max": 36.61498036498037,
+   "extremos_sao_estados": true
+  },
+  "SOC1": {
+   "min": 0.42966979037648095,
+   "max": 0.8171515561569689,
+   "extremos_sao_estados": true
+  },
+  "SOC2": {
+   "min": 0.463,
+   "max": 0.567,
+   "extremos_sao_estados": true
+  },
+  "ENV1": {
+   "min": 0.0,
+   "max": 0.44364061687749085,
+   "extremos_sao_estados": true
+  },
+  "ENV2": {
+   "min": 6.8040141869919815,
+   "max": 473.2992158481221,
+   "extremos_sao_estados": true
+  },
+  "INS1": {
+   "min": 0.2475480179812015,
+   "max": 11.615216288215146,
+   "extremos_sao_estados": true
+  },
+  "INS2": {
+   "min": 8.607550706873507,
+   "max": 15.621480289621884,
+   "extremos_sao_estados": true
+  }
+ },
+ "resumo": {
+  "TEC": {
+   "dif_max_abs": 0.0009,
+   "n_dentro_tol": 12,
+   "n": 12
+  },
+  "ECO": {
+   "dif_max_abs": 0.0008,
+   "n_dentro_tol": 12,
+   "n": 12
+  },
+  "SOC": {
+   "dif_max_abs": 0.0006,
+   "n_dentro_tol": 12,
+   "n": 12
+  },
+  "ENV": {
+   "dif_max_abs": 0.0008,
+   "n_dentro_tol": 12,
+   "n": 12
+  },
+  "INS": {
+   "dif_max_abs": 0.0007,
+   "n_dentro_tol": 12,
+   "n": 12
+  },
+  "AESI": {
+   "dif_max_abs": 0.0005,
+   "n_dentro_tol": 12,
+   "n": 12
+  },
+  "AESI_so_2a": {
+   "dif_max_abs": 0.0004,
+   "n_dentro_tol": 12,
+   "n": 12
+  }
+ }
+}

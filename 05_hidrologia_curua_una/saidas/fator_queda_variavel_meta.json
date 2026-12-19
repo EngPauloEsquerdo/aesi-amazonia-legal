@@ -1,0 +1,42 @@
+{
+ "gerado_por": "03_fator_queda_variavel.py",
+ "Q_turb_m3s": 262.5,
+ "queda_climatologica_m": {
+  "1": 19.35,
+  "2": 19.31,
+  "3": 18.95,
+  "4": 18.52,
+  "5": 19.38,
+  "6": 20.45,
+  "7": 20.97,
+  "8": 21.0,
+  "9": 20.61,
+  "10": 20.05,
+  "11": 19.52,
+  "12": 19.16
+ },
+ "resposta_queda_anomalia_vazao": {
+  "estiagem": {
+   "b": 0.0673,
+   "r": 0.292,
+   "meses": 153
+  },
+  "cheia": {
+   "b": -0.0715,
+   "r": -0.423,
+   "meses": 151
+  }
+ },
+ "correlacao_anual_queda_x_vazao_2000_2025": 0.02,
+ "produtibilidade_medida": {
+  "mediana_MW_por_m3s": 0.17251,
+  "queda_mediana_m": 19.54,
+  "rendimento_mediano": 0.9037,
+  "vazao_turbinada_p95_pos_UG4_m3s": 260.0
+ },
+ "entradas": {
+  "05_hidrologia_curua_una/saidas/ons_curua_una_diario.csv": "f3ad9b7b87de853d3d0cfc5972cd544f0b98587b54f0cd5ce8c3d79e8e639f78",
+  "$AESI_HIDRO/mgb/linha_base_power/SIM_MC_1829.TXT": "1a3632be11cf934fc0d03b33333eaf41ae82f424168b1bf63708000ce6632753",
+  "$AESI_HIDRO/energia/resumo_produtibilidade.csv": "6d3335a51ddcbcab8abeeb630f789c92460aac46091dd9ffb94c8662a224c64d"
+ }
+}
